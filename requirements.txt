@@ -1,0 +1,5 @@
+whisper
+pydub
+inaSpeechSegmenter
+deep-translator
+TTS
